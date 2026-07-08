@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Caching
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Sensitive configuration & secrets
+.env
+.env.*
+!.env.example
+settings.json
+*.key
+*.pem
+
+# Output & temp data
+*.log
+*.wav
+temp_shots/
+temp_shots*
